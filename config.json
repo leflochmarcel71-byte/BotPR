@@ -1,0 +1,12 @@
+{
+  "depot": "casact/chainladder-python",
+  "fork": "leflochmarcel71-byte/chainladder-python",
+  "branche_cible": "main",
+  "fichiers_regles": ["docs/library/governance.md", "docs/library/contributing.md"],
+  "modele": "qwen3.6-local",
+  "modele_secours": "qwen-ski-cpu",
+  "image": "bot-pr-chainladder",
+  "formater": true,
+  "minutes_par_issue": 60,
+  "pr_par_jour": 1
+}

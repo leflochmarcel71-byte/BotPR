@@ -1,0 +1,2 @@
+{"defaultProvider": "ollama", "defaultModel": "qwen3.6-local", "defaultThinkingLevel": "off", "httpIdleTimeoutMs": 1800000,
+ "compaction": {"enabled": true, "reserveTokens": 9216, "keepRecentTokens": 4096}}

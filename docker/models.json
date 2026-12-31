@@ -1,0 +1,35 @@
+{
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://relais:11434/v1",
+      "api": "openai-completions",
+      "apiKey": "ollama",
+      "models": [
+        {
+          "id": "qwen3.6-local",
+          "contextWindow": 20480,
+          "maxTokens": 4096,
+          "input": [
+            "text"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none"
+          }
+        },
+        {
+          "id": "qwen-ski-cpu",
+          "contextWindow": 24576,
+          "maxTokens": 4096,
+          "input": [
+            "text"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none"
+          }
+        }
+      ]
+    }
+  }
+}
